@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>和尚人格影院_沉浸式禅意观影空间_私人影音剧场</title>
+<meta name="description" content="和尚人格影院专注沉浸式禅意观影空间设计，提供私人影音剧场、静心主题片单、家庭影院声学方案与全国门店预约服务。">
+<meta name="keywords" content="和尚人格影院,禅意观影空间,私人影音剧场,静心主题片单,家庭影院声学">
+<meta name="author" content="和尚人格影院">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.heshangrengeyingyuan.example/">
+<style>
+:root{
+  --brand:#2f6f62;
+  --brand-deep:#1f4a42;
+  --brand-soft:#e6f0ec;
+  --accent:#c8873a;
+  --accent-soft:#f7ecdd;
+  --ink:#1d2624;
+  --ink-2:#3d4b47;
+  --muted:#6b7a76;
+  --line:#d6e0dc;
+  --bg:#f5f8f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,74,66,.10);
+  --shadow-sm:0 4px 14px rgba(31,74,66,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-deep);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-deep)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.3rem)}
+p{margin:0 0 1em}
+.lead{color:var(--ink-2);font-size:1.05rem}
+.sec{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.28em .9em;border-radius:999px;margin-bottom:.7em
+}
+.eyebrow{color:var(--accent);font-weight:600;font-size:.85rem;letter-spacing:.12em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,248,246,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand) 0%,var(--brand-deep) 55%,var(--accent) 130%);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand-deep)
+}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e9f2ee 0%,#f5f8f6 45%,#f9f1e6 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(200,135,58,.16),transparent 70%);
+  pointer-events:none
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding:clamp(2.2rem,5vw,4rem) 0 clamp(2.6rem,5vw,4.4rem)}
+.hero h1{font-size:clamp(1.7rem,4vw,2.85rem);color:var(--brand-deep)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.3rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none;color:#fff}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.btn:active{transform:translateY(0)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);
+  border-radius:12px;padding:.6rem .9rem;font-size:.82rem;color:var(--brand-deep);font-weight:600;box-shadow:var(--shadow-sm)
+}
+
+/* marquee notes */
+.ticker{background:var(--brand-deep);color:#dcebe6;overflow:hidden;white-space:nowrap}
+.ticker-track{display:inline-flex;gap:3rem;padding:.65rem 0;animation:slide 26s linear infinite;font-size:.88rem}
+.ticker-track span::before{content:"◆";color:var(--accent);margin-right:.6rem;font-size:.7rem}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation:none}}
+
+/* cards / grid */
+.grid{display:grid;gap:1.15rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2cb}
+.card p:last-child{margin-bottom:0}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.7rem
+}
+.card.alt .ico{background:var(--accent-soft);color:#8a5a1c}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:all .2s;font-weight:500
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.45rem .95rem;
+  font-size:.9rem;min-width:11rem;color:var(--ink)
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-box button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;cursor:pointer
+}
+.search-box button:hover{background:var(--brand-deep)}
+.empty-tip{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center}
+.empty-tip.show{display:block}
+
+/* film cards */
+.film-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.film-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.film-card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e7eeeb}
+.film-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.film-card:hover .thumb img{transform:scale(1.06)}
+.film-card .cate{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,74,66,.86);color:#fff;
+  font-size:.75rem;padding:.2rem .7rem;border-radius:999px;letter-spacing:.04em
+}
+.film-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.film-body h3{margin-bottom:.35rem;font-size:1.05rem}
+.film-body p{font-size:.9rem;color:var(--muted);flex:1}
+.film-meta{display:flex;align-items:center;gap:.6rem;margin-top:.8rem;font-size:.85rem;color:var(--muted)}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-2);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;cursor:pointer;transition:all .2s;font-weight:600
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#8a5a1c}
+.fav-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.film-meta .spacer{flex:1}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+  background:var(--brand-soft);width:1.25rem;height:1.25rem;border-radius:50%;
+  display:grid;place-items:center;font-size:.75rem;line-height:1
+}
+
+/* quotes / voices */
+.voice{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1.1rem 1.2rem}
+.voice .who{display:flex;align-items:center;gap:.7rem;margin-top:.8rem}
+.voice .avatar{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.voice .who b{display:block;font-size:.92rem;color:var(--brand-deep)}
+.voice .who span{font-size:.8rem;color:var(--muted)}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:1rem;font-weight:600;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit
+}
+.faq-q .sign{transition:transform .25s;color:var(--accent);font-size:1.15rem}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.timeline .tl{position:relative;margin-bottom:1.6rem}
+.timeline .tl::before{
+  content:"";position:absolute;left:-2.05rem;top:.45rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)
+}
+.timeline .tl b{display:block;color:var(--brand-deep);font-size:.95rem}
+.timeline .tl span{font-size:.8rem;color:var(--accent);letter-spacing:.06em}
+.timeline .tl p{margin:.3rem 0 0;font-size:.93rem;color:var(--ink-2)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#2f6f62 65%,#3b8474);
+  color:#eaf4f1;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe4de;margin-bottom:0}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:10rem;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;border-radius:999px;padding:.7rem 1rem;font-size:.92rem
+}
+.cta-form input::placeholder{color:#bfd9d2}
+.cta-form input:focus{outline:none;border-color:var(--accent);background:rgba(255,255,255,.2)}
+.cta-form button{
+  border:none;background:var(--accent);color:#2b1a06;font-weight:700;border-radius:999px;
+  padding:.7rem 1.4rem;cursor:pointer;font-size:.92rem;transition:background .2s,transform .18s
+}
+.cta-form button:hover{background:#d99a4e;transform:translateY(-2px)}
+
+/* footer */
+.site-footer{background:#16211e;color:#b6c8c3;padding:2.6rem 0 1.2rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#eaf4f1;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#b6c8c3}
+.site-footer a:hover{color:#fff}
+.site-footer .brandline{font-size:.88rem;line-height:1.8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fa5a0}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.copy-link{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;cursor:pointer;font-weight:600
+}
+.copy-link:hover{border-color:var(--brand);color:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure img{aspect-ratio:16/9}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.5rem;gap:.15rem;display:none
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .9rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{flex:1;min-width:0}
+}
+@media (max-width:480px){
+  .g4{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{left:.6rem;bottom:.6rem;font-size:.76rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"和尚人格影院",
+  "alternateName":"和尚人格影院·沉浸式禅意观影空间",
+  "url":"https://www.heshangrengeyingyuan.example/",
+  "logo":"https://www.heshangrengeyingyuan.example/logo.png",
+  "description":"和尚人格影院专注沉浸式禅意观影空间与私人影音剧场的设计与运营，提供静心主题片单、声学方案与全国门店预约。",
+  "foundingDate":"2019-05-16",
+  "areaServed":"中国大陆",
+  "sameAs":["https://weibo.com/heshangrengeyingyuan","https://www.douyin.com/user/heshangrengeyingyuan"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "telephone":"400-018-2019",
+    "contactType":"客户服务",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"和尚人格影院",
+  "url":"https://www.heshangrengeyingyuan.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.heshangrengeyingyuan.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="和尚人格影院 首页">
+      <span class="logo-mark" aria-hidden="true">和</span>
+      <span>和尚人格影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#concept">影院理念</a></li>
+        <li><a href="#films">静心片单</a></li>
+        <li><a href="#space">空间设计</a></li>
+        <li><a href="#voices">观众评述</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#visit">预约到店</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">沉浸式禅意观影空间 · 私人影音剧场</p>
+        <h1 id="heroTitle">和尚人格影院：把一场电影，过成<em>一次静心</em></h1>
+        <p class="lead">和尚人格影院并不把观影当作单纯的娱乐消费。我们把影院视作一处可以放慢呼吸的静室：隔音墙体收起城市的喧哗，暖光与木质吸声面抚平情绪的褶皱，一部片子在恰当的光比与声压里被完整看见。从选片、场次到落座，每一步都围绕「专注」二字展开。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看本期静心片单</a>
+          <a class="btn btn-ghost" href="#visit">预约到店体验</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><span>城市直营门店</span></div>
+          <div><b>86 座</b><span>主题影音厅</span></div>
+          <div><b>4.9 / 5</b><span>会员综合评分</span></div>
+          <div><b>0.18s</b><span>厅内混响控制</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="和尚人格影院私人影音剧场内部，暖色壁灯与木质吸声墙面围合成安静的观影空间" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge">全景声 · 沉浸式禅意观影空间</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>静心主题片单每周三更新</span><span>单场限 8 人，保留呼吸感</span><span>声压严格控制在 82dB 以内</span><span>入场前十分钟静默引导</span>
+      <span>静心主题片单每周三更新</span><span>单场限 8 人，保留呼吸感</span><span>声压严格控制在 82dB 以内</span><span>入场前十分钟静默引导</span>
+    </div>
+  </div>
+
+  <!-- CONCEPT -->
+  <section class="sec" id="concept" aria-labelledby="conceptTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">品牌理念</span>
+        <h2 id="conceptTitle">和尚人格影院为什么选择「慢一点」</h2>
+        <p class="lead">今天的观众并不缺内容，缺的是一个能安心看完一场片的容器。和尚人格影院把这件事拆成四层去解决：空间、声音、光线与秩序。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◍</div>
+          <h3>空间：少即是静</h3>
+          <p>每个影音厅面积控制在 28 至 46 平方米，座位数从不超过 12 席。低密度布局让呼吸声与衣料摩擦不至于互相干扰，也让银幕的亮度可以落到更低的舒适区间。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">♪</div>
+          <h3>声音：声压克制的全景声</h3>
+          <p>和尚人格影院采用 7.2.4 配置，但在调音时主动压低环绕电平，把动态留给对白与环境细节。厅内混响时间控制在 0.18 秒左右，既不干涩，也不拖尾。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">☀</div>
+          <h3>光线：2700K 的留白</h3>
+          <p>观影过程中保留 8% 的幕墙洗墙光，避免全黑环境造成的视觉疲劳。散场时灯光以 12 秒渐进抬升，让瞳孔有时间适应，这被称为「温柔的退场」。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">✿</div>
+          <h3>秩序：不打扰的约定</h3>
+          <p>静默引导、无广告片头、手机收纳盒，这些细节共同构成和尚人格影院的观影礼仪。观众离场时会收到一张手写片尾卡，记录当天片名与一句注脚。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILMS -->
+  <section class="sec" id="films" aria-labelledby="filmsTitle" style="background:#eef4f1">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">静心主题片单</span>
+        <h2 id="filmsTitle">本期精选片单与主题场次</h2>
+        <p class="lead">每一部入选和尚人格影院片单的作品，都要通过三条标准：叙事节奏留有呼吸的空白、影像光线不制造焦虑、声音层次经得起低音量聆听。你可以按主题筛选，也可以直接搜索片名。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="zen">禅意冥想</button>
+        <button class="chip" data-filter="nature">自然记录</button>
+        <button class="chip" data-filter="human">人间观察</button>
+        <button class="chip" data-filter="sound">声音疗愈</button>
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="搜索片名或主题" aria-label="搜索片单">
+          <button type="button" id="filmSearchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="filmGrid">
+        <article class="film-card" data-cate="zen" data-key="静水之上 禅意冥想 湖面 清晨">
+          <div class="thumb">
+            <span class="cate">禅意冥想</span>
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="清晨湖面雾气缭绕，对应和尚人格影院禅意冥想主题片目《静水之上》" loading="lazy" width="800" height="500">
+          </div>
+          <div class="film-body">
+            <h3>静水之上</h3>
+            <p>全片七十二分钟几乎没有对白，镜头跟着一位老船夫在黎明的湖面往返。和尚人格影院为此片单独调低了高频，让水声更贴近耳侧的低语。</p>
+            <div class="film-meta">
+              <button class="like-btn" type="button" data-like="38">♥ 38</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>72 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cate="nature" data-key="苔原纪 自然记录 极地 苔藓">
+          <div class="thumb">
+            <span class="cate">自然记录</span>
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="阳光穿过森林树冠的自然记录画面，对应和尚人格影院自然记录单元《苔原纪》" loading="lazy" width="800" height="500">
+          </div>
+          <div class="film-body">
+            <h3>苔原纪</h3>
+            <p>用四个季节拍摄同一片苔原的低机位记录。影片在和尚人格影院的自然记录单元中连续三个月保持最高复看率。</p>
+            <div class="film-meta">
+              <button class="like-btn" type="button" data-like="64">♥ 64</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>105 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cate="human" data-key="长巷一日 人间观察 老街 市井">
+          <div class="thumb">
+            <span class="cate">人间观察</span>
+            <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=800&q=70" alt="城市老街巷道的日常光影，对应和尚人格影院人间观察系列《长巷一日》" loading="lazy" width="800" height="500">
+          </div>
+          <div class="film-body">
+            <h3>长巷一日</h3>
+            <p>一条不足三百米的老巷，从早市的热闹到入夜的安静，摄像师在这里蹲守了整整十一个月，最终剪成九十分钟的人间切片。</p>
+            <div class="film-meta">
+              <button class="like-btn" type="button" data-like="92">♥ 92</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>89 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cate="sound" data-key="钟声回廊 声音疗愈 寺院 回声">
+          <div class="thumb">
+            <span class="cate">声音疗愈</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="山间寺院长廊与钟声氛围，对应和尚人格影院声音疗愈片目《钟声回廊》" loading="lazy" width="800" height="500">
+          </div>
+          <div class="film-body">
+            <h3>钟声回廊</h3>
+            <p>以六声道现场录音为核心的声音纪录片，记录三处古建筑中钟磬声的衰减过程。本场次建议观众闭眼聆听前十五分钟。</p>
+            <div class="film-meta">
+              <button class="like-btn" type="button" data-like="57">♥ 57</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>60 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cate="zen" data-key="云来云去 禅意冥想 云端 旅途">
+          <div class="thumb">
+            <span class="cate">禅意冥想</span>
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=70" alt="云海与山脊的辽阔景象，对应和尚人格影院禅意冥想片目《云来云去》" loading="lazy" width="800" height="500">
+          </div>
+          <div class="film-body">
+            <h3>云来云去</h3>
+            <p>一部关于漫长旅途的公路影像诗，节奏缓慢却不沉闷。许多观众在和尚人格影院的复看统计里，把它当作周末的固定仪式。</p>
+            <div class="film-meta">
+              <button class="like-btn" type="button" data-like="71">♥ 71</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>96 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-cate="nature" data-key="雨的节奏 自然记录 雨滴 窗台">
+          <div class="thumb">
+            <span class="cate">自然记录</span>
+            <img src="https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?auto=format&fit=crop&w=800&q=70" alt="雨滴落在窗前的水痕特写，对应和尚人格影院自然记录单元《雨的节奏》" loading="lazy" width="800" height="500">
+          </div>
+          <div class="film-body">
+            <h3>雨的节奏</h3>
+            <p>以不同城市的雨季为段落，记录雨声与城市噪音的相互吞没。和尚人格影院为该片设置了无字幕放映场，只保留声音与画面。</p>
+            <div class="film-meta">
+              <button class="like-btn" type="button" data-like="45">♥ 45</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+              <span class="spacer"></span>
+              <span>58 分钟</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的片目，试试「禅意」「自然」「声音」等关键词，或查看全部静心主题片单。</p>
+    </div>
+  </section>
+
+  <!-- SPACE -->
+  <section class="sec" id="space" aria-labelledby="spaceTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="和尚人格影院影音厅内景，原木护墙板与隐藏式音响共同控制厅内混响" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <span class="eyebrow">空间设计</span>
+          <h2 id="spaceTitle">一间影音厅的六道工序</h2>
+          <p class="lead">和尚人格影院把所有看不见的部分放在前面做：墙体、龙骨、吸声棉、隔声垫、吊顶与踢脚。它们不会出现在照片里，却决定了你坐下之后是否真的能安静。</p>
+          <ul class="checklist">
+            <li>双层隔声墙体，厅与厅之间设 120mm 空腔，避免低频串音</li>
+            <li>低频陷阱布置在四角，防止驻波在方寸之间堆积</li>
+            <li>天花隐藏式扬声器与幕布保持 100 度俯角，减少反射</li>
+            <li>座椅采用短绒面料，兼顾吸声与久坐舒适度</li>
+            <li>地面铺装使用静音胶垫，走动声压低于 35dB</li>
+            <li>全厅无外露线缆，检修口设在观众视线之外</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g3" style="margin-top:2.2rem">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⌂</div>
+          <h3>单厅面积与席位</h3>
+          <p>和尚人格影院的门店大多只有三到六间厅，每间不超过十二席。少厅意味着更从容的排片，也让每一场都能做细致的调音确认。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">◷</div>
+          <h3>场次密度</h3>
+          <p>同一厅每日排片不超过五场，场间预留四十五分钟做通风与设备复位。这个间隔看似浪费，却保证了下一批观众进门时的空气与气味。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>设备维护</h3>
+          <p>投影光源每季度校色一次，扬声器每半年做一次频响复测。和尚人格影院的技术团队把校准记录贴在厅外，观众可以看到当日的校色编号。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="sec" id="voices" aria-labelledby="voicesTitle" style="background:#eef4f1">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">观众评述</span>
+        <h2 id="voicesTitle">来过的人怎么说</h2>
+        <p class="lead">我们更愿意用长期会员的复述来介绍和尚人格影院，而不是渲染形容词。以下是来自不同城市观众的真实反馈摘录。</p>
+      </div>
+      <div class="grid g3">
+        <blockquote class="voice">
+          <p>「第一次在影院里没有看手机。不是因为规则，而是声音的层次让我舍不得分心。散场灯光抬起来的那几秒，安静得有点感动。」</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="会员陈先生头像" loading="lazy" width="120" height="120">
+            <div><b>陈先生</b><span>杭州 · 会员两年</span></div>
+          </div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>「带父母一起来的，说比家里沙发舒服太多。厅里温度不会太冷，久坐也不会腰酸。这种小事反而最能说明和尚人格影院的用心。」</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="会员林女士头像" loading="lazy" width="120" height="120">
+            <div><b>林女士</b><span>成都 · 家庭观影常客</span></div>
+          </div>
+        </blockquote>
+        <blockquote class="voice">
+          <p>「做声音后期出身，本来对厅内混响很挑剔。和尚人格影院的 0.18 秒数值不是写在纸上，是坐进去能听出来的。」</p>
+          <div class="who">
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="会员吴先生头像" loading="lazy" width="120" height="120">
+            <div><b>吴先生</b><span>上海 · 声音工程师</span></div>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="sec" id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">品牌纪事</span>
+        <h2 id="storyTitle">和尚人格影院的七年</h2>
+        <p class="lead">从一个十二席的小厅开始，和尚人格影院始终把节奏控制在团队能亲手校准的范围内。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl">
+          <span>2019</span>
+          <b>首个影音厅落地</b>
+          <p>在杭州城西开出第一间十二席的私人影音剧场，确立「低密度放映」的基本方式。</p>
+        </div>
+        <div class="tl">
+          <span>2021</span>
+          <b>静心主题片单成形</b>
+          <p>把零散的选片经验整理成四条主题线：禅意冥想、自然记录、人间观察、声音疗愈。</p>
+        </div>
+        <div class="tl">
+          <span>2023</span>
+          <b>声学标准对外公开</b>
+          <p>发布厅内混响与声压控制标准，把和尚人格影院的调音参数写成可复用的文档。</p>
+        </div>
+        <div class="tl">
+          <span>2025</span>
+          <b>十二城直营网络</b>
+          <p>完成十二个城市的直营布局，共八十六间主题影音厅，全部采用同一套校准流程。</p>
+        </div>
+        <div class="tl">
+          <span>2026</span>
+          <b>「十分钟静默」计划</b>
+          <p>在全部门店推行入场静默引导，让每一次观影从呼吸的节奏开始。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq" aria-labelledby="faqTitle" style="background:#eef4f1">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2 id="faqTitle">关于和尚人格影院的七个问题</h2>
+        <p class="lead">首次到店的观众最常问到这些，我们一次说清楚。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">和尚人格影院和普通私人影院有什么区别？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>普通私人影院侧重包厢与自由度，和尚人格影院更重视放映本身的秩序：席位更少、场间留出复位时间、片单经过统一筛选，并且在观众入场时提供静默引导。我们希望观众是为了一部作品而坐下，而不是为了换个地方待着。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">静心主题片单多久更新一次？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>每周三更新一次，每次替换两到三部影片。四条主题线保持轮换，其中禅意冥想与声音疗愈两个单元更新最频繁，自然记录与人间观察则以长期放映为主。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童可以入场吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以，但需要选择标注为「亲子友好」的场次。这类场次的声压上限比常规场次再低 6dB，灯光保留比例更高，并配备可调节坐垫。普通场次建议十二岁以上观众参与，以免影响同厅的静默氛围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">厅内可以使用手机吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>放映期间请勿点亮屏幕。每厅入口设有静音收纳盒，观众可自愿存放，离场时凭手环取回。紧急情况可联系厅外服务台，会有人轻声进入协助。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否接受包场与团体预约？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>接受。和尚人格影院为团体观众提供六席、八席与十二席三种包场方案，并可在片单内指定影片。二十人以上的活动建议提前七日预约，以便安排厅位与调音复测。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员权益包含哪些内容？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会员可优先预约新片场次、享受跨城通兑、获得每次散场的片尾手写卡，并参与每季度一次的声学校准开放日。年费会员还可预约厅内试听，了解自己的听感偏好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">买票后可以改期或退票吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>开场前六小时可免费改期一次，开场前两小时取消收取少量手续费。和尚人格影院的场次席位有限，提前调整能让我们把位置留给其他观众。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT / CTA -->
+  <section class="sec" id="visit" aria-labelledby="visitTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="visitTitle">预约一次和尚人格影院的到店体验</h2>
+          <p>留下联系方式，我们会根据你所在城市推送可预约的厅位与当日片单，并附上入场前的静默引导说明。所有信息仅用于预约沟通。</p>
+        </div>
+        <form class="cta-form" id="bookForm" novalidate>
+          <input type="text" id="bookName" placeholder="称呼，如「陈先生」" aria-label="您的称呼">
+          <input type="tel" id="bookPhone" placeholder="手机号码" aria-label="手机号码">
+          <button type="submit">提交预约</button>
+        </form>
+      </div>
+
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>服务城市</h3>
+          <p>杭州、上海、南京、苏州、成都、武汉、西安、广州、深圳、厦门、青岛、北京，共十二城直营门店。</p>
+        </article>
+        <article class="card alt">
+          <div class="ico" aria-hidden="true">✉</div>
+          <h3>联系我们</h3>
+          <p>客服热线 400-018-2019，每日 10:00 至 22:00；邮箱 hello@heshangrengeyingyuan.example。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">❖</div>
+          <h3>到店提示</h3>
+          <p>建议提前二十分钟到店，先在一层茶室静坐片刻。和尚人格影院不设广告片头，影片准时开始。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>和尚人格影院</h4>
+        <p class="brandline">和尚人格影院专注沉浸式禅意观影空间与私人影音剧场的建设与运营，以低密度席位、克制的声压与温和的光线，为观众保留一整块不被打断的时间。</p>
+      </div>
+      <div>
+        <h4>品牌栏目</h4>
+        <ul>
+          <li><a href="#concept">影院理念</a></li>
+          <li><a href="#films">静心片单</a></li>
+          <li><a href="#space">空间设计</a></li>
+          <li><a href="#story">品牌纪事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#visit">预约到店</a></li>
+          <li><a href="#voices">观众评述</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题关键词</h4>
+        <ul>
+          <li>禅意观影空间</li>
+          <li>私人影音剧场</li>
+          <li>静心主题片单</li>
+          <li>家庭影院声学</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 和尚人格影院 · 保留所有权利</span>
+      <span>
+        <button class="copy-link" type="button" id="copyLinkBtn">复制本页链接</button>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var anchors = document.querySelectorAll('.nav-links a');
+  function setActive(id){
+    anchors.forEach(function(a){
+      var isMatch = a.getAttribute('href') === '#' + id;
+      a.classList.toggle('active', isMatch);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ setActive(en.target.id); }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 片单筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#filmGrid .film-card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('filmSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cateOk = currentFilter === 'all' || card.dataset.cate === currentFilter;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var searchOk = !q || text.indexOf(q) !== -1;
+      var show = cateOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('filmSearchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已按「' + searchInput.value.trim() + '」筛选片单');
+    } else {
+      showToast('请输入片名或主题关键词');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.like, 10) || 0;
+      var isOn = btn.classList.toggle('on');
+      var count = isOn ? base + 1 : base;
+      btn.dataset.like = count;
+      btn.textContent = (isOn ? '♥ ' : '♡ ') + count;
+      if(isOn){ showToast('已为这部影片点赞'); }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var isOn = btn.classList.toggle('on');
+      btn.textContent = isOn ? '★ 已收藏' : '☆ 收藏';
+      showToast(isOn ? '已加入你的收藏片单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 预约表单 */
+  var bookForm = document.getElementById('bookForm');
+  bookForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('bookName').value.trim();
+    var phone = document.getElementById('bookPhone').value.trim();
+    if(!name){ showToast('请填写您的称呼'); document.getElementById('bookName').focus(); return; }
+    if(!/^1[3-9]\d{9}$/.test(phone)){ showToast('请输入正确的手机号码'); document.getElementById('bookPhone').focus(); return; }
+    showToast(name + '，预约信息已记录，稍后与您联系');
+    bookForm.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('本页链接已复制'); } catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
