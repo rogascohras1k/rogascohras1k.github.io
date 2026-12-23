@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃瓜在线每日大赛_每日热点赛事资讯_在线围观每日大赛</title>
+<meta name="description" content="吃瓜在线每日大赛官方资讯站，每日汇聚热点赛事与围观看点，解读每日大赛赛程、排名与热门话题，带你登录吃瓜在线看清每日大赛全貌。">
+<meta name="keywords" content="吃瓜在线每日大赛,每日热点赛事,在线围观大赛,每日大赛赛程,吃瓜在线">
+<meta name="theme-color" content="#1f2b4d">
+<link rel="canonical" href="https://www.chigua-daily-game.example/">
+<meta property="og:title" content="吃瓜在线每日大赛_每日热点赛事资讯_在线围观每日大赛">
+<meta property="og:description" content="吃瓜在线每日大赛官方资讯站，每日汇聚热点赛事与围观看点，解读每日大赛赛程、排名与热门话题。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f2b4d;
+  --brand-2:#2f4a86;
+  --accent:#e8663c;
+  --accent-soft:#fdece5;
+  --mint:#2fa88c;
+  --ink:#1b2233;
+  --muted:#5b6577;
+  --line:#dfe4ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(27,34,51,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+.wrap{width:min(92vw,var(--maxw));margin-inline:auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#f5a24b);
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--muted);font-size:.95rem;transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#eef2fa;color:var(--brand)}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:#eef2fa;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;color:var(--brand);
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,var(--brand) 0%,#2c3f70 55%,#3a5a99 100%);
+  color:#fff;padding:3.4rem 0 3rem;margin-bottom:2rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;
+  width:56vw;height:56vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(232,102,60,.45),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.25;margin:.2rem 0 .8rem;letter-spacing:.5px}
+.tagline{color:#c9d6f2;font-size:.85rem;letter-spacing:2px;margin:0}
+.hero p.lead{color:#dbe4f7;margin:0 0 1.4rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.65rem 1.15rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:.2s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,102,60,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#d2542c;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{margin:.1rem 0 .6rem;font-size:1rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.9rem;color:#dbe4f7}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;padding:.35rem 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card b{color:#ffd9c9}
+
+/* Sections */
+section{padding:2.2rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.25rem,2.2vw,1.65rem);margin:0 0 .25rem;color:var(--brand)}
+.sec-head p{margin:0;color:var(--muted);font-size:.93rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:1.6px;color:var(--accent);font-weight:700}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(27,34,51,.13);border-color:#c6d3ee}
+.card h3{margin:.55rem 0 .45rem;font-size:1.05rem;color:var(--brand)}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.thumb{
+  border-radius:12px;overflow:hidden;background:#e7ecf7;
+  aspect-ratio:16/10;
+}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  display:inline-block;font-size:.74rem;padding:.15rem .55rem;border-radius:999px;
+  background:var(--accent-soft);color:#b8451f;font-weight:700;
+}
+.badge.mint{background:#e0f5ef;color:#1c7a63}
+.badge.blue{background:#e6edfb;color:#2f4a86}
+.meta{display:flex;gap:.8rem;flex-wrap:wrap;color:#8892a6;font-size:.8rem;margin-top:.6rem}
+
+/* Filter */
+.tools{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.1rem}
+.search{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .8rem;box-shadow:var(--shadow)
+}
+.search input{border:0;outline:0;flex:1;padding:.35rem 0;font-size:.95rem;background:transparent;color:var(--ink)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+  font-size:.88rem;color:var(--muted);transition:.2s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.hidden{display:none !important}
+
+/* Featured / blog list */
+.list{display:grid;gap:1rem}
+.item{
+  display:grid;grid-template-columns:200px 1fr;gap:1.1rem;align-items:stretch;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.item:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(27,34,51,.12)}
+.item .thumb{border-radius:0;aspect-ratio:auto;min-height:140px}
+.item .body{padding:1rem 1.1rem 1rem 0}
+.item h3{margin:.4rem 0 .4rem;font-size:1.05rem}
+.item p{margin:0;color:var(--muted);font-size:.92rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .75rem;font-size:.83rem;color:var(--muted);transition:.2s;
+}
+.act:hover,.act:focus-visible{border-color:var(--brand-2);color:var(--brand)}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:#f2b79f;color:#b8451f;font-weight:700}
+.act.saved[aria-pressed="true"]{background:#e0f5ef;border-color:#9ed8c9;color:#1c7a63}
+
+/* FAQ */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:600;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details[open] summary{background:#f2f6fd}
+.faq .ans{padding:.2rem 1.1rem 1rem;color:var(--muted);font-size:.93rem}
+
+/* Stats */
+.stats{
+  background:linear-gradient(140deg,#f2f6fd,#e9effa);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.6rem;
+}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stats b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand)}
+.stats span{font-size:.85rem;color:var(--muted)}
+
+/* Footer */
+footer.site{background:var(--brand);color:#c9d6f2;margin-top:2.5rem;padding:2.2rem 0 1.2rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .6rem;font-size:.98rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer li{padding:.22rem 0}
+footer a:hover{color:#fff;text-decoration:underline}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:1.4rem;padding-top:.9rem;font-size:.82rem;color:#a9b8d6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,26,40,.55);display:grid;place-items:center;
+  padding:1rem;z-index:210;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.4rem;
+  box-shadow:0 22px 50px rgba(0,0,0,.3);transform:translateY(10px);transition:.25s;
+}
+.modal.show .modal-box{transform:translateY(0)}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand)}
+.modal-box p{color:var(--muted);font-size:.93rem;margin:0 0 1rem}
+.modal-box .row{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.close-x{float:right;border:0;background:#eef2fa;color:var(--brand);border-radius:8px;padding:.25rem .55rem}
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:150;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);box-shadow:var(--shadow);
+  font-size:1.05rem;opacity:0;pointer-events:none;transition:.25s;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand);color:#fff}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (max-width:768px){
+  nav.main{display:none;width:100%;order:3}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem;padding:.5rem 0 .3rem;border-top:1px solid var(--line);margin-top:.4rem}
+  .burger{display:block}
+  .bar{flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .item{grid-template-columns:1fr}
+  .item .thumb{aspect-ratio:16/9;min-height:0}
+  .item .body{padding:0 1.1rem 1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:2.4rem 0 2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot"></span>吃瓜在线每日大赛</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#daily">每日大赛</a></li>
+        <li><a href="#topics">热门看点</a></li>
+        <li><a href="#guide">参赛指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="tagline">CHIGUA ONLINE · DAILY CONTEST</p>
+        <h1>吃瓜在线每日大赛，每天一场清晰可追的热点赛场</h1>
+        <p class="lead">吃瓜在线每日大赛把每日赛程、参赛名单、实时排名与热门讨论集中在一页呈现。无论你想快速了解今天的看点，还是想回顾往期精彩，这里都能找到完整脉络。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#daily">查看今日赛程</a>
+          <a class="btn btn-ghost" href="#topics">浏览热门看点</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日大赛速览">
+        <h3>今日大赛速览 · 12月3日</h3>
+        <ul>
+          <li><span>开赛时间</span><b>19:30</b></li>
+          <li><span>今日赛道</span><b>人气 / 创意 / 挑战</b></li>
+          <li><span>围观人数</span><b>12.8 万</b></li>
+          <li><span>当前榜首</span><b>「夜航船」</b></li>
+          <li><span>话题热度</span><b>持续上升</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="daily" class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">TODAY&nbsp;·&nbsp;每日大赛</span>
+        <h2>吃瓜在线每日大赛今日赛程与看点</h2>
+        <p>每天更新赛程、赛道分配与实时排名，围观前先看重点。</p>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="吃瓜在线每日大赛夜间赛场灯光与围观人群" loading="lazy"></div>
+        <span class="badge">人气赛道</span>
+        <h3>人气赛道：谁在今晚登顶</h3>
+        <p>人气赛道以实时围观人数与互动量为评判依据，今晚三位选手的差距始终保持在百级区间，赛果存在明显变数。</p>
+        <div class="meta"><span>19:30 开赛</span><span>围观 12.8 万</span></div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="创意赛道选手在桌前准备每日大赛参赛作品" loading="lazy"></div>
+        <span class="badge mint">创意赛道</span>
+        <h3>创意赛道：三分钟定成败</h3>
+        <p>创意赛道限定三分钟展示，评委从完成度、叙事与现场反馈三个维度打分，往年黑马多出自这一赛道。</p>
+        <div class="meta"><span>20:10 开赛</span><span>评委 9 位</span></div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="挑战赛道选手们进行每日大赛限时任务" loading="lazy"></div>
+        <span class="badge blue">挑战赛道</span>
+        <h3>挑战赛道：限时任务难度加码</h3>
+        <p>挑战赛道本轮加入了随机变量，选手需要在十五分钟内完成指定任务，临场应变能力成为胜负关键。</p>
+        <div class="meta"><span>20:50 开赛</span><span>限时 15 分钟</span></div>
+      </article>
+    </div>
+
+    <div class="stats" style="margin-top:1.3rem">
+      <div class="stats-grid">
+        <div><b>365</b><span>年度赛事天数</span></div>
+        <div><b>1,240+</b><span>累计参赛选手</span></div>
+        <div><b>86.7 万</b><span>日均围观人次</span></div>
+        <div><b>4.9</b><span>围观体验评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">HIGHLIGHTS&nbsp;·&nbsp;热门看点</span>
+        <h2>每日大赛热门看点与往期回顾</h2>
+        <p>用搜索和标签快速筛选你关心的赛段与话题。</p>
+      </div>
+    </div>
+
+    <div class="tools">
+      <label class="search" for="q">
+        <span aria-hidden="true">🔍</span>
+        <input id="q" type="search" placeholder="搜索赛段、选手或看点关键词" autocomplete="off">
+      </label>
+      <div class="chips" role="group" aria-label="标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="人气" aria-pressed="false">人气</button>
+        <button class="chip" data-tag="创意" aria-pressed="false">创意</button>
+        <button class="chip" data-tag="挑战" aria-pressed="false">挑战</button>
+        <button class="chip" data-tag="点评" aria-pressed="false">点评</button>
+      </div>
+    </div>
+
+    <div class="list" id="list">
+      <article class="item" data-tag="人气 点评">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="每日大赛人气赛道现场观众实时投票画面" loading="lazy"></div>
+        <div class="body">
+          <span class="badge">人气 · 点评</span>
+          <h3>人气赛道复盘：领先优势只维持了四分钟</h3>
+          <p>昨晚的人气赛道出现了罕见的持续反超。选手「夜航船」在前半程落后近八千票，却依靠中段的稳定控场实现逆转，最终以微弱优势拿下当日头名。围观者的投票节奏与赛道规则的变化高度相关。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">👍 点赞 <span class="num">128</span></button>
+            <button class="act saved" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-link="#topics">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item" data-tag="创意">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1504805572947-34fad45aed93?auto=format&fit=crop&w=800&q=70" alt="创意赛道每日大赛选手展示作品的瞬间" loading="lazy"></div>
+        <div class="body">
+          <span class="badge mint">创意</span>
+          <h3>创意赛道：把三分钟做成一首完整的叙事</h3>
+          <p>创意赛道考验的不是时长，而是结构。本届评分表中，开场十五秒的信息密度占比最高。多位选手选择用一句反差极大的开场抓住注意力，再在结尾回收，完成度明显高于平铺直叙的作品。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">👍 点赞 <span class="num">96</span></button>
+            <button class="act saved" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-link="#topics">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item" data-tag="挑战">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=70" alt="挑战赛道每日大赛限时任务进行中的选手" loading="lazy"></div>
+        <div class="body">
+          <span class="badge blue">挑战</span>
+          <h3>挑战赛道：随机变量为何让比赛更好看</h3>
+          <p>本轮挑战赛在任务开始前才公布附加条件，选手无法提前准备。评审认为，这种设计把注意力从「背答案」拉回到「现场判断」，也让围观者的讨论更有参与感，弹幕即时分析成了一大看点。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">👍 点赞 <span class="num">74</span></button>
+            <button class="act saved" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-link="#topics">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item" data-tag="人气">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=70" alt="吃瓜在线每日大赛排名榜与围观者的讨论" loading="lazy"></div>
+        <div class="body">
+          <span class="badge">人气</span>
+          <h3>周排名更新：前三名差距缩小到 1.2%</h3>
+          <p>最新周排名中，前三名选手的积分差距已经缩小到 1.2%。按照每日大赛的积分规则，只要在人气赛道进入前二，就有机会在下周完成名次轮换，最后两场的表现将直接决定周冠军归属。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">👍 点赞 <span class="num">61</span></button>
+            <button class="act saved" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-link="#topics">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="item" data-tag="点评 挑战">
+        <div class="thumb"><img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=800&q=70" alt="每日大赛评审在挑战赛道现场打分" loading="lazy"></div>
+        <div class="body">
+          <span class="badge">点评 · 挑战</span>
+          <h3>评审手记：新手最该注意的三件事</h3>
+          <p>评审在赛后分享中提到，新人最容易忽略的是节奏控制：前半段铺得太满，后半段就失去腾挪空间。其次是现场反馈的读取，最后是收尾的稳定性。把这三件事固定成流程，成绩常有明显提升。</p>
+          <div class="actions">
+            <button class="act like" aria-pressed="false">👍 点赞 <span class="num">53</span></button>
+            <button class="act saved" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-link="#topics">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty hidden" id="empty">没有找到匹配的看点，换个关键词或标签试试。</p>
+  </section>
+
+  <section id="guide" class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">GUIDE&nbsp;·&nbsp;参赛指南</span>
+        <h2>如何参与吃瓜在线每日大赛</h2>
+        <p>从报名到完赛，四个步骤走完整条流程。</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <span class="badge">第 1 步</span>
+        <h3>注册与赛道选择</h3>
+        <p>在吃瓜在线每日大赛页面完成基础注册后，可根据自身擅长方向选择人气、创意或挑战赛道。同一账号每日最多参与两条赛道。</p>
+      </article>
+      <article class="card">
+        <span class="badge mint">第 2 步</span>
+        <h3>赛前准备与设备检查</h3>
+        <p>开赛前一小时可进入候场区，确认网络、画面与音频状态。候场期间可以反复演练流程，正式开赛后计时不会因为设备问题而暂停。</p>
+      </article>
+      <article class="card">
+        <span class="badge blue">第 3 步</span>
+        <h3>正式参赛与实时评分</h3>
+        <p>按照赛道规则完成指定任务，评委与围观数据将同步计入当日成绩。评分面板在结束后十分钟内公示，如有疑问可在公示期内提出。</p>
+      </article>
+      <article class="card">
+        <span class="badge">第 4 步</span>
+        <h3>赛后复盘与积分累计</h3>
+        <p>每场比赛结束后都会生成个人复盘页，包含节奏曲线、关键得分点与改进建议。连续参赛可累积周积分，参与月度评选。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">FAQ&nbsp;·&nbsp;常见问答</span>
+        <h2>关于每日大赛的常见问题</h2>
+        <p>点击展开查看详细说明。</p>
+      </div>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>吃瓜在线每日大赛每天几点开始？</summary>
+        <div class="ans">常规场次于每日 19:30 开始，人气赛道、创意赛道与挑战赛道依次进行，整场大约持续两个小时。特殊活动日会提前在首页公示调整后的时间。</div>
+      </details>
+      <details>
+        <summary>围观需要注册账号吗？</summary>
+        <div class="ans">仅围观无需注册，可直接浏览赛程、排名与看点文章。参与投票、收藏和发表评论则需要登录账号，以便记录你的互动状态。</div>
+      </details>
+      <details>
+        <summary>每日大赛的成绩如何计算？</summary>
+        <div class="ans">人气赛道以实时围观与互动数据为主，创意与挑战赛道采用评委打分加现场反馈的复合计分方式，各项权重在赛前公示，避免赛中出现争议。</div>
+      </details>
+      <details>
+        <summary>错过了直播还能回看吗？</summary>
+        <div class="ans">可以。每场比赛在结束后三小时内生成回看页面与赛况摘要，重点片段会同步整理进热门看点栏目，方便快速补课。</div>
+      </details>
+      <details>
+        <summary>新人参赛有没有保护机制？</summary>
+        <div class="ans">首次参赛的选手会被标记为新人组，在同赛道中单独统计部分基础分，同时在赛前提供流程讲解，帮助更快熟悉节奏。</div>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">ABOUT&nbsp;·&nbsp;关于我们</span>
+        <h2>关于吃瓜在线每日大赛</h2>
+      </div>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <h3>我们做什么</h3>
+        <p>吃瓜在线每日大赛聚焦每日热点赛事的整理与解读，把分散的赛程、成绩和讨论汇总为清晰可信的内容。我们坚持每日更新，用克制的方式呈现比赛本身，让每一位围观者都能快速抓住重点。</p>
+      </article>
+      <article class="card">
+        <h3>联系我们与投稿</h3>
+        <p>如果你有赛事线索、选手故事或选题建议，欢迎通过页面右下角的投稿入口与我们沟通。所有投稿将在三个工作日内回复，符合规范的线索会优先进入每日选题池。</p>
+        <div class="actions">
+          <button class="act" id="submitBtn">✉ 投稿入口</button>
+          <button class="act copy" data-link="#contact">🔗 复制本页链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>吃瓜在线每日大赛</h4>
+        <p style="font-size:.9rem;margin:0">每日热点赛事资讯与围观指南，把吃瓜在线每日大赛的赛程、排名与看点讲清楚。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#daily">每日大赛赛程</a></li>
+          <li><a href="#topics">热门看点回顾</a></li>
+          <li><a href="#guide">参赛指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>围观须知</h4>
+        <ul>
+          <li>赛程时间以页面公示为准</li>
+          <li>成绩公示期为一小时</li>
+          <li>投稿请在三个工作日内查收回复</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 吃瓜在线每日大赛 · 保留所有权利</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close-x" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">请将赛事线索、选手故事或选题建议发送至 editor@chigua-daily-game.example，我们会在三个工作日内回复。</p>
+    <div class="row">
+      <button class="btn btn-primary" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // Search + tag filter
+  var q=document.getElementById('q');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items=Array.prototype.slice.call(document.querySelectorAll('#list .item'));
+  var empty=document.getElementById('empty');
+  var curTag='全部';
+  function applyFilter(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var tag=it.getAttribute('data-tag')||'';
+      var text=it.textContent.toLowerCase();
+      var okTag=(curTag==='全部')||tag.indexOf(curTag)>-1;
+      var okKw=(!kw)||text.indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      it.classList.toggle('hidden',!show);
+      if(show)shown++;
+    });
+    empty.classList.toggle('hidden',shown>0);
+  }
+  q.addEventListener('input',applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      curTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // Likes
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var val=parseInt(num.textContent,10);
+      if(pressed){num.textContent=val-1;btn.setAttribute('aria-pressed','false');}
+      else{num.textContent=val+1;btn.setAttribute('aria-pressed','true');showToast('已点赞，感谢支持');}
+    });
+  });
+
+  // Save / collect
+  document.querySelectorAll('.act.saved').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.textContent=pressed?'☆ 收藏':'★ 已收藏';
+      showToast(pressed?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  // Copy link
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=location.origin+location.pathname+btn.getAttribute('data-link');
+      var done=function(){showToast('链接已复制到剪贴板');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(done);
+      }else{
+        var t=document.createElement('textarea');t.value=link;document.body.appendChild(t);
+        t.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(t);done();
+      }
+    });
+  });
+
+  // Modal
+  var modal=document.getElementById('modal');
+  var submitBtn=document.getElementById('submitBtn');
+  function openModal(){modal.classList.add('show');}
+  function closeModal(){modal.classList.remove('show');}
+  submitBtn.addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',function(){closeModal();showToast('已查收，感谢投稿');});
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  // Back to top
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"吃瓜在线每日大赛",
+      "url":"https://www.chigua-daily-game.example/",
+      "description":"吃瓜在线每日大赛官方资讯站，每日汇聚热点赛事与围观看点，解读每日大赛赛程、排名与热门话题。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"吃瓜在线每日大赛",
+      "url":"https://www.chigua-daily-game.example/",
+      "logo":"https://www.chigua-daily-game.example/logo.png",
+      "email":"editor@chigua-daily-game.example",
+      "foundingDate":"2026-01-01"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"吃瓜在线每日大赛每天几点开始？","acceptedAnswer":{"@type":"Answer","text":"常规场次于每日 19:30 开始，人气赛道、创意赛道与挑战赛道依次进行。"}},
+        {"@type":"Question","name":"围观需要注册账号吗？","acceptedAnswer":{"@type":"Answer","text":"仅围观无需注册，参与投票、收藏和评论需要登录账号。"}},
+        {"@type":"Question","name":"每日大赛的成绩如何计算？","acceptedAnswer":{"@type":"Answer","text":"人气赛道以实时围观与互动数据为主，创意与挑战赛道采用评委打分加现场反馈的复合计分方式。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
